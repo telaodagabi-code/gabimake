@@ -1,0 +1,30 @@
+export const PRICING_PLANS = [
+    {
+        id: 'starter',
+        name: 'Pack Iniciante',
+        credits: 50,
+        price: 29.90,
+        priceId: process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_STARTER || 'price_placeholder_starter',
+        description: 'Perfeito para começar a criar suas fotos.',
+        features: ['50 Créditos', 'Alta Qualidade', 'Acesso Instantâneo'],
+    },
+    {
+        id: 'pro',
+        name: 'Pack Pro',
+        credits: 150,
+        price: 69.90,
+        priceId: process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_PRO || 'price_placeholder_pro',
+        description: 'O melhor custo-benefício para quem quer mais.',
+        popular: true,
+        features: ['150 Créditos', 'Suporte Prioritário', 'Novos Estilos Primeiro'],
+    },
+    {
+        id: 'mega',
+        name: 'Pack Mega',
+        credits: 400,
+        price: 149.90,
+        priceId: process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_MEGA || 'price_placeholder_mega',
+        description: 'Para criadores que não querem limites.',
+        features: ['400 Créditos', 'Tudo do Pro', 'Melhor Valor por Crédito'],
+    },
+];
